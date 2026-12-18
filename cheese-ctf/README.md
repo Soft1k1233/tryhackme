@@ -154,8 +154,8 @@ Read root flag via SUID `xxd`:
 | user.txt | `THM{9f2ce3df1beeecaf695b3a8560c682704c31b17a}` |
 | root.txt | `THM{dca7548609481080f7af4b7b0a929b11e5e0167c}` |
 
-![user flag](screenshots/CTF1.png)
-![root flag](screenshots/CTF2.png)
+![user flag](screenshots/user-flag.png)
+![root flag](screenshots/root-flag.png)
 
 ---
 
