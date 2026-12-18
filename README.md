@@ -5,7 +5,6 @@ Personal log of TryHackMe room
 | Room | Topics | Status |
 | :--- | :--- | :--- |
 | [Wereville Git Recon](./wereville-git-recon/README.md) | Web Recon, PDF Metadata, `.git` Exposure | Done |
-cat << 'EOF' > wereville-git-recon/README.md
 # Wereville Git Recon
 
 - **Platform:** TryHackMe
