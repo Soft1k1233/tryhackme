@@ -1,0 +1,4 @@
+*.ovpn
+*.key
+*.pem
+.DS_Store
