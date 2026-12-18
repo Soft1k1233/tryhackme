@@ -5,4 +5,4 @@ Personal log of TryHackMe rooms.
 | Room | Topics | Status | Writeup |
 | :--- | :--- | :--- | :--- |
 | Room 404 | Web Recon, PDF Metadata, `.git` Exposure | Done | [room-404/README.md](room-404/README.md) |
-| Cheese CTF | SQLi, LFI, PHP Filter Chain, systemd, SUID | Done | cheese-ctf/README.md |
+| Cheese CTF | SQLi, LFI, PHP Filter Chain, systemd, SUID | Done | [cheese-ctf/README.md](cheese-ctf/README.md) |
