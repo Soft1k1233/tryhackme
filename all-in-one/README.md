@@ -99,7 +99,7 @@ cat /home/elyana/user.txt
 ## 5. elyana → root
 
 ```bash
-/sudo -l
+sudo -l
 ```
 
 ```
