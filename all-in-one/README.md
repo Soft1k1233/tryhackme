@@ -18,7 +18,7 @@ Full chain: **WordPress enumeration → Mail Masta LFI → `wp-config.php` leak 
 ## 1. Enumeration
 
 ```bash
-/gobuster dir -u http://10.114.186.28/ -w /usr/share/wordlists/dirb/common.txt -t 50
+gobuster dir -u http://10.114.186.28/ -w /usr/share/wordlists/dirb/common.txt -t 50
 gobuster dir -u http://10.114.186.28/wordpress -w /usr/share/wordlists/dirb/common.txt -t 50
 ```
 
@@ -131,7 +131,7 @@ cat root.txt
 
 ---
 
-/## Key Takeaways
+## Key Takeaways
 
 - WordPress plugin `mail-masta` LFI → `wp-config.php` leak.
 - Reused DB credentials for WP admin.
