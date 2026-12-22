@@ -1,4 +1,4 @@
-/# TryHackMe Writeups
+# TryHackMe Writeups
 
 Personal log of TryHackMe rooms.
 
