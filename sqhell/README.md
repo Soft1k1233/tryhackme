@@ -126,11 +126,11 @@ sqlmap -u "http://10.113.191.166/terms-and-conditions" --headers="X-Forwarded-Fo
 
 | Point | Flag |
 |---|---|
-| `/login` | `flag1` |
-| `/register/user-check` | `flag2` |
-| `/post?id=` | `flag3` |
-| `/user?id=` | `flag4` |
-| `/terms-and-conditions` | `flag5` |
+| `/login` | `THM{FLAG1:E786483E5A53075750F1FA792E823BD2}` |
+| `/register/user-check` | `THM{FLAG2:C678ABFE1C01FCA19E03901CEDAB1D15}` |
+| `/post?id=` | `THM{FLAG3:97AEB3B28A4864416718F3A5FAF8F308}` |
+| `/user?id=` | `THM{FLAG4:BDF317B14EEF80A3F90729BF2B426BEF}` |
+| `/terms-and-conditions` | 'THM{FLAG5:B9C690D3B914F7038BA1FC65B3FDF3C8}` |
 
 ![flag1](screenshots/Flag1.png)
 ![flag2](screenshots/Flag2.png)
