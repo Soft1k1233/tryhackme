@@ -260,9 +260,9 @@ cat /root/flag3
 | flag2 | `THM{Y0u_won't_mak3_IT_furTH3r_th@n_th1S}` |
 | flag3 | `THM{GOOD_Game_Blue_GG}` |
 
-![flag1](screenshots/Flag1.png)
-![flag2](screenshots/Flag2.png)
-![flag3](screenshots/Flag3.png)
+![flag1](screenshots/flag1.png)
+![flag2](screenshots/flag2.png)
+![flag3](screenshots/flag3.png)
 
 ---
 
